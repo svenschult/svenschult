@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, ich bin Sven
 
-<!--
-**svenschult/svenschult** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Fachinformatiker für Systemintegration  
+🔐 Fokus: IT-Security & Netzwerke  
 
-Here are some ideas to get you started:
+## 🚀 Aktuelle Projekte
+- Aufbau eines Homelabs mit Active Directory
+- Erste Schritte im Bereich Pentesting
+- Python zur Automatisierung von IT-Aufgaben
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills
+- Windows Server / Active Directory
+- Netzwerke (Grundlagen)
+- Python (Basics & Data Analysis)
+
+## 📂 Meine Projekte
+-Ich baue aktuell mein IT-Portfolio aktiv aus.
