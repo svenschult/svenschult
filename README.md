@@ -1,98 +1,133 @@
+# Sven Schult
 
-# Hallo, ich bin Sven Schult
-
-**Fachinformatiker für Systemintegration | IT-Automatisierung | Python | IT-Security**
+Fachinformatiker für Systemintegration | IT-Automatisierung | Python | IT-Sicherheit
 
 ## Über mich
 
-Nach 18 Jahren bei der Bundeswehr widme ich mich meiner beruflichen Zukunft in der IT.
+Nach rund 18 Jahren bei der Bundeswehr habe ich mich beruflich in Richtung Informationstechnologie weiterentwickelt.
 
-Meine Schwerpunkte liegen in der Systemintegration, der Automatisierung von IT-Prozessen, der Softwareentwicklung mit Python sowie der IT-Sicherheit.
+Meine fachlichen Schwerpunkte liegen in der Systemintegration, der Automatisierung von IT-Prozessen, der Softwareentwicklung mit Python sowie der Analyse und Absicherung von IT-Infrastrukturen.
 
-Mich interessiert insbesondere, wie sich komplexe technische Herausforderungen durch durchdachte, sichere und benutzerfreundliche Softwarelösungen vereinfachen lassen.
+Neben meiner Qualifikation als Fachinformatiker für Systemintegration beschäftige ich mich intensiv mit der Entwicklung eigener Softwarelösungen und dem Aufbau virtualisierter IT-Umgebungen.
 
-## Meine Projekte
+Mein Ziel ist es, technische Herausforderungen durch strukturierte, nachvollziehbare und praxisorientierte Lösungen zu bewältigen.
+
+## Projekte
 
 ### InfraLens
 
-Eine Software zur Analyse, Dokumentation und Sicherheitsbewertung von IT-Infrastrukturen.
+Eine modulare Software zur Analyse, Inventarisierung, Dokumentation und Sicherheitsbewertung von IT-Infrastrukturen.
+
+Funktionsbereiche:
 
 - Netzwerkanalyse und Geräteerkennung
-- IT-Inventarisierung
-- Sicherheits- und Risikobewertung
-- Automatisierte Berichterstellung
+- Erfassung von Betriebssystemen und Netzwerkdiensten
+- Inventarisierung von IT-Infrastrukturen
+- Risiko- und Sicherheitsbewertung
+- Erstellung strukturierter Analyseberichte
 - Kundenverwaltung und Analysehistorie
 
-**Technologien:** Python, Netzwerktechnologien, IT-Security
+Technologien: Python, PySide6, Nmap, Netzwerktechnologien und IT-Security.
 
-[Zum Repository](https://github.com/svenschult/infralens)
-
-### DeskFlow
-
-Eine modulare Softwarelösung zur zentralen Organisation und Digitalisierung betrieblicher Arbeitsprozesse.
-
-- Aufgaben- und Terminverwaltung
-- Zentrale Organisation von Arbeitsabläufen
-- Lokale Datenbankverwaltung
-- Modularer und erweiterbarer Softwareaufbau
-
-**Geplante Erweiterungen:** Helpdesk, Mitarbeiterverwaltung, Zeiterfassung, Projektverwaltung, interne Kommunikation und E-Mail-Integration.
-
-**Technologien:** Python, Flask, SQLite, HTML, CSS, JavaScript
-
-## Technologien und Fachbereiche
-
-### Programmierung und Softwareentwicklung
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-- Python-Programmierung
-- IT-Prozessautomatisierung
-- Webentwicklung
-- Datenanalyse
-- Softwarearchitektur und Projektdokumentation
-- Versionsverwaltung
-
-### Systemintegration und IT-Sicherheit
-
-- Windows Server und Active Directory
-- Windows- und Linux-Systeme
-- Netzwerkadministration und TCP/IP
-- IT-Infrastrukturanalyse
-- Schwachstellenanalyse
-- IT-Sicherheitsmanagement
-- Penetration Testing (Weiterbildung)
-
-## Ausbildung und Weiterbildungen
-
-- Fachinformatiker für Systemintegration
-- Data Analyst mit Python
-- Python Programmer
-
-## Aktuelle Entwicklungsschwerpunkte
-
-- Entwicklung eigener Softwarelösungen
-- Automatisierung betrieblicher IT-Prozesse
-- Cybersecurity und IT-Sicherheitsmanagement
-- KI-gestützte Prozessautomatisierung
-- Integration von KI-Agenten und Assistenzsystemen
-- Softwarearchitektur und modulare Anwendungsentwicklung
-
-## Was mich antreibt
-
-Technologie sollte Probleme lösen, Prozesse vereinfachen und einen tatsächlichen Mehrwert schaffen.
-
-Mein Ziel ist es, nicht nur bestehende IT-Systeme zu verstehen und zu administrieren, sondern auch eigenständig Lösungen zu entwickeln, die sich langfristig sinnvoll einsetzen und erweitern lassen.
-
-## Kontakt und Netzwerk
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sven_Schult-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/svenschult)
+[Zum InfraLens-Repository](https://github.com/svenschult/infralens)
 
 ---
 
-*Stillstand ist keine Option. Lernen, entwickeln, verbessern.*
+### DeskFlow
+
+Eine modulare, mehrbenutzerfähige Softwarelösung zur zentralen Organisation und Digitalisierung betrieblicher Arbeitsprozesse.
+
+Das Projekt verbindet eine moderne Desktopanwendung mit einer selbst gehosteten, virtualisierten Client-Server-Infrastruktur.
+
+#### Implementierte Funktionen
+
+- Aufgaben- und Terminverwaltung
+- Moderne Desktopoberfläche mit Glassmorphism und animierter Navigation
+- Einzelplatz- und Mehrbenutzerbetrieb
+- Lokale und zentrale Datenhaltung
+- Benutzerverwaltung und Authentifizierung
+- Rollenbasierte Zugriffskontrolle (RBAC)
+- Separat geschütztes Administrator-Backend
+- REST-API und Client-Server-Kommunikation
+- TLS-verschlüsselte Netzwerkkommunikation
+- Containerisierte Serverbereitstellung
+- Datenbankmigrationen
+- Datensicherung und Wiederherstellung
+- Automatisierte Software- und Integrationstests
+
+#### Geplante Erweiterungen
+
+- Mitarbeiter- und Teamverwaltung
+- Helpdesk und Ticketsystem
+- Zeiterfassung
+- Projektverwaltung
+- Dokumentenverwaltung und Dateifreigaben
+- Interne Echtzeitkommunikation
+- Gmail, Google Calendar und Google Tasks
+- Automatisierung betrieblicher Arbeitsabläufe
+
+#### Technische Infrastruktur
+
+Der DeskFlow-Server wird innerhalb einer virtuellen Ubuntu-Umgebung betrieben. Die Serverarchitektur basiert auf Docker, PostgreSQL, FastAPI und Nginx.
+
+Der Zugriff erfolgt über eine TLS-verschlüsselte Verbindung zwischen Desktopanwendung und Server.
+
+Technologien: Python, PySide6, FastAPI, SQLite, PostgreSQL, SQLAlchemy, Alembic, Docker, Docker Compose, Nginx, Ubuntu Server, VirtualBox und Vagrant.
+
+Aktueller Entwicklungsstand: Version 0.3.0 – Vorabversion für Entwicklungs- und Testumgebungen.
+
+[Zum DeskFlow-Repository](https://github.com/svenschult/deskflow)
+
+[Aktuelle Version](https://github.com/svenschult/deskflow/releases/tag/v0.3.0)
+
+## Technische Kenntnisse
+
+| Bereich | Technologien und Schwerpunkte |
+|---|---|
+| Programmierung | Python, PowerShell, Bash, SQL |
+| Desktopentwicklung | PySide6 |
+| Backend-Entwicklung | FastAPI, REST-API |
+| Datenbanken | SQLite, PostgreSQL, SQLAlchemy, Alembic |
+| Betriebssysteme | Windows, Linux, Ubuntu Server |
+| Virtualisierung | VirtualBox, Vagrant |
+| Containerisierung | Docker, Docker Compose |
+| Serveradministration | Nginx, SSH, TLS |
+| Netzwerktechnik | TCP/IP, DNS, Netzwerkanalyse, Nmap |
+| IT-Sicherheit | Zugriffskontrolle, Authentifizierung, Risikoanalyse |
+| Qualitätssicherung | Pytest, Ruff, Gitleaks |
+| Versionsverwaltung | Git, GitHub |
+| Datenanalyse | Python-basierte Datenverarbeitung und Auswertung |
+
+## Aktuelle fachliche Schwerpunkte
+
+- IT-Systemintegration
+- Python-Softwareentwicklung
+- Automatisierung von IT-Prozessen
+- Linux-Serveradministration
+- Selbst gehostete Cloud-Infrastrukturen
+- Containerisierung und Virtualisierung
+- Identity and Access Management
+- Netzwerksicherheit
+- Schwachstellenanalyse und Pentesting
+- Sichere Softwarearchitekturen
+
+## Entwicklungsgrundsätze
+
+Bei meinen Projekten lege ich besonderen Wert auf:
+
+- Modulare und wartbare Softwarearchitekturen
+- Nachvollziehbare technische Entscheidungen
+- Strukturierte Projektdokumentation
+- Automatisierte Tests
+- Sicherheit und Datenschutz
+- Versionskontrolle
+- Reproduzierbare Bereitstellungsprozesse
+- Kontinuierliche technische Weiterentwicklung
+
+Meine Projekte dienen sowohl der praktischen Anwendung als auch der kontinuierlichen Erweiterung meiner technischen Kenntnisse.
+
+## Kontakt
+
+LinkedIn: [linkedin.com/in/svenschult](https://www.linkedin.com/in/svenschult)
+
+GitHub: [github.com/svenschult](https://github.com/svenschult)
